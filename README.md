@@ -44,8 +44,7 @@ This will show the host mcu
 
 Then plug in the KCM with the toolhead disconnected
 
-```ls 
--la /dev/serial/by-id/```
+```ls -la /dev/serial/by-id/```
 The new one is the kcm mcu
 
 Plug in the toolhead
